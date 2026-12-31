@@ -1,0 +1,11 @@
+# Claves
+.env
+# Datos de cursos, alumnos y trabajos subidos
+uploads/
+base_de_datos/*
+!base_de_datos/schema.sql
+# Python
+python/
+__pycache__/
+*.pyc
+.venv/
